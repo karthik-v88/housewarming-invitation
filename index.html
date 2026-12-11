@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#6A020A">
+  <title>Housewarming Invitation - Manikandan &amp; Family</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Raleway:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    :root {
+      --gold: #c58b2a;
+      --red: #6a020a;
+      --red-light: #8b1e1e;
+      --green: #326942;
+      --cream: #fff8ef;
+      --paper: #faf3e8;
+      --ink: #1e1b15;
+      --muted: #58413f;
+      --line: #dfbfbc;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #f1e6d4;
+      color: var(--ink);
+      font-family: "Raleway", sans-serif;
+    }
+    .page {
+      min-height: 100vh;
+      width: 100%;
+      max-width: 440px;
+      margin: 0 auto;
+      padding: 24px 20px;
+    }
+    .frame {
+      background: #fff;
+      border: 1px solid rgba(197, 139, 42, 0.5);
+      border-radius: 24px;
+      padding: 16px;
+      box-shadow: 0 8px 30px rgba(106, 2, 10, 0.08);
+    }
+    .inner {
+      border: 1px solid rgba(197, 139, 42, 0.25);
+      border-radius: 16px;
+      padding: 16px;
+    }
+    header, section { text-align: center; }
+    .badge {
+      display: inline-flex;
+      margin: 4px auto 8px;
+      padding: 4px 16px;
+      border: 1px solid rgba(197, 139, 42, 0.4);
+      border-radius: 999px;
+      background: #fcdbd8;
+      color: var(--red);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+    }
+    .eyebrow {
+      margin: 0;
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+    }
+    .hero {
+      width: 100%;
+      height: 224px;
+      margin: 16px 0;
+      border: 1px solid rgba(197, 139, 42, 0.3);
+      border-radius: 12px;
+      object-fit: cover;
+    }
+    .host { margin: 8px 0 16px; }
+    .host p { margin: 0 0 8px; color: var(--muted); }
+    h1 {
+      margin: 0 0 8px;
+      color: var(--red);
+      font-family: "Playfair Display", serif;
+      font-size: 30px;
+      line-height: 36px;
+    }
+    .host .copy {
+      max-width: 360px;
+      margin: 0 auto;
+      color: var(--ink);
+      font-size: 14px;
+      line-height: 22px;
+    }
+    .divider {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin: 16px 0;
+      color: var(--gold);
+    }
+    .divider::before, .divider::after {
+      content: "";
+      height: 1px;
+      flex: 1;
+      background: rgba(197, 139, 42, 0.35);
+    }
+    .material-symbols-outlined {
+      font-family: "Material Symbols Outlined";
+      font-size: 20px;
+      line-height: 1;
+      vertical-align: middle;
+    }
+    .card {
+      margin: 16px 0;
+      padding: 16px;
+      border: 1px solid rgba(197, 139, 42, 0.35);
+      border-radius: 12px;
+      background: var(--paper);
+      text-align: left;
+    }
+    .card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    h2 {
+      margin: 0;
+      color: var(--red);
+      font-family: "Playfair Display", serif;
+      font-size: 20px;
+      line-height: 28px;
+    }
+    h3 {
+      margin: 8px 0 0;
+      font-size: 16px;
+      line-height: 24px;
+    }
+    .date-big {
+      margin: 16px 0 8px;
+      font-size: 16px;
+      font-weight: 600;
+    }
+    .time {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--muted);
+      font-family: monospace;
+      font-size: 13px;
+    }
+    .action, .call, .share {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 44px;
+      margin-top: 16px;
+      border: 0;
+      border-radius: 999px;
+      font-family: "Raleway", sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .action {
+      border: 1px solid var(--line);
+      background: #fff;
+      color: var(--red);
+    }
+    .call {
+      background: var(--red);
+      color: #fff;
+    }
+    .maps {
+      background: var(--green);
+      color: #fff;
+    }
+    .address {
+      margin: 12px 0 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 22px;
+    }
+    .copy-icon {
+      display: grid;
+      width: 40px;
+      height: 40px;
+      flex: 0 0 auto;
+      place-items: center;
+      border: 1px solid var(--line);
+      border-radius: 50%;
+      background: #fff;
+      color: var(--ink);
+      cursor: pointer;
+    }
+    .feedback {
+      min-height: 18px;
+      margin: 8px 0 0;
+      color: var(--green);
+      font-size: 11px;
+    }
+    .contact {
+      border-color: rgba(197, 139, 42, 0.35);
+      background: var(--paper);
+    }
+    .contact-text {
+      margin: 12px 0 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 22px;
+    }
+    .footer {
+      padding: 8px 0 0;
+      text-align: center;
+    }
+    .footer p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .share {
+      width: auto;
+      min-height: 40px;
+      margin: 8px auto 0;
+      background: transparent;
+      color: var(--green);
+      gap: 6px;
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="frame">
+      <div class="inner">
+        <header>
+          <div class="badge">Griha Pravesham</div>
+          <p class="eyebrow">Housewarming Ceremony</p>
+        </header>
+
+        <img class="hero"
+          src="https://lh3.googleusercontent.com/aida/ALJJyrBPeBx7f8_RyjE3T8h2qGQ68_ERCK1wZVqihmpRfwcuXlgv_Y9Z_enwpJV9EYj3800wGyjwpVH9OGrI7ODMYnGqG-Utd-rETx44b448SvEWEE-P9JJVx0Oox61PqmaYkVNasJIiIPqw0LEbUHrUy5GXLtrlaA7L-BGKW6dRZuhh1mzpz20oqmsy5sODH5GxG6-V-MUEm2VVmBK7_tQ5iwSfsuuqoSUNq0lKRRjuHFrpuD4MgQR7Aaa6o8Z6"
+          alt="Traditional South Indian kuthuvilakku lamp and festive decorations">
+
+        <section class="host">
+          <p>With warm hearts and gratitude,</p>
+          <h1>Manikandan &amp; Family</h1>
+          <p class="copy">joyfully invite you and your family to bless our new home with your gracious presence.</p>
+        </section>
+
+        <div class="divider"><span class="material-symbols-outlined">flare</span></div>
+
+        <article class="card">
+          <div class="card-header">
+            <div class="title">
+              <span class="material-symbols-outlined" style="color: var(--red)">calendar_month</span>
+              <h2>When</h2>
+            </div>
+            <span style="font-family: monospace">13/12/2026</span>
+          </div>
+          <div class="date-big">Sunday, 13 December 2026</div>
+          <div class="time">
+            <span class="material-symbols-outlined" style="color: var(--green)">schedule</span>
+            <span>4:00 PM - 6:00 PM</span>
+          </div>
+          <button id="save-date-btn" class="action" type="button">
+            <span class="material-symbols-outlined" style="margin-right: 8px">event_available</span>
+            <span id="save-date-label">Save the Date</span>
+          </button>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <div>
+              <div class="title">
+                <span class="material-symbols-outlined" style="color: var(--green)">temple_hindu</span>
+                <h2>Where</h2>
+              </div>
+              <h3>Capital City by TNCD</h3>
+            </div>
+            <button id="copy-address-btn" class="copy-icon" type="button" aria-label="Copy venue address">
+              <span class="material-symbols-outlined">content_copy</span>
+            </button>
+          </div>
+          <p id="venue-address-text" class="address">S.F. No. 276/2B, Nehru Nagar West, Kalapatti, Coimbatore, Tamil Nadu 641048, India</p>
+          <div id="copy-address-feedback" class="feedback" aria-live="polite"></div>
+          <a class="action maps" href="https://share.google/tc7TH46L4bg4JfUtc" target="_blank" rel="noopener noreferrer">
+            <span class="material-symbols-outlined" style="margin-right: 8px">location_on</span>
+            Open in Maps
+          </a>
+        </article>
+
+        <section class="card contact" aria-labelledby="contact-heading">
+          <div class="card-header">
+            <div class="title">
+              <span class="material-symbols-outlined" style="color: var(--red)">call</span>
+              <h2 id="contact-heading">Contact</h2>
+            </div>
+            <span style="font-family: monospace">9930726516</span>
+          </div>
+          <p class="contact-text">For directions or any assistance, please feel free to reach out to us.</p>
+          <a class="call" href="tel:9930726516">
+            <span class="material-symbols-outlined" style="margin-right: 8px">call</span>
+            Call 9930726516
+          </a>
+        </section>
+
+        <footer class="footer">
+          <p>Your presence and blessings mean the world to us.</p>
+          <a id="whatsapp-share" class="share" href="#" target="_blank" rel="noopener noreferrer">
+            <span class="material-symbols-outlined">share</span>
+            Share on WhatsApp
+          </a>
+        </footer>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      var invitationUrl = "https://karthik-v88.github.io/housewarming-invitation/";
+      var whatsappMessage =
+        "You are warmly invited to Manikandan & Family's Housewarming on Sunday, 13 December 2026 (4:00 PM - 6:00 PM) at Capital City by TNCD, Kalapatti, Coimbatore.\n" +
+        invitationUrl;
+      document.getElementById("whatsapp-share").href =
+        "https://wa.me/?text=" + encodeURIComponent(whatsappMessage);
+
+      document.getElementById("save-date-btn").addEventListener("click", function () {
+        var calendar = [
+          "BEGIN:VCALENDAR",
+          "VERSION:2.0",
+          "PRODID:-//Housewarming Invitation//EN",
+          "BEGIN:VEVENT",
+          "UID:manikandan-housewarming-20261213@karthik-v88.github.io",
+          "DTSTAMP:20261211T180552Z",
+          "DTSTART:20261213T103000Z",
+          "DTEND:20261213T123000Z",
+          "SUMMARY:Manikandan & Family - Housewarming",
+          "LOCATION:Capital City by TNCD, Kalapatti, Coimbatore",
+          "DESCRIPTION:Housewarming Ceremony",
+          "END:VEVENT",
+          "END:VCALENDAR"
+        ].join("\r\n");
+        var blob = new Blob([calendar], { type: "text/calendar;charset=utf-8" });
+        var link = document.createElement("a");
+        link.href = URL.createObjectURL(blob);
+        link.download = "Manikandan-Housewarming.ics";
+        link.click();
+        URL.revokeObjectURL(link.href);
+        document.getElementById("save-date-label").textContent = "Date Saved - Sun 13 Dec";
+      });
+
+      document.getElementById("copy-address-btn").addEventListener("click", async function () {
+        var address = "Capital City by TNCD, " + document.getElementById("venue-address-text").textContent.trim();
+        try {
+          await navigator.clipboard.writeText(address);
+          document.getElementById("copy-address-feedback").textContent = "Address copied to clipboard";
+        } catch (err) {
+          document.getElementById("copy-address-feedback").textContent = "Unable to copy automatically";
+        }
+        setTimeout(function () {
+          document.getElementById("copy-address-feedback").textContent = "";
+        }, 2500);
+      });
+    })();
+  </script>
+</body>
+</html>
